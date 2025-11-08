@@ -1,0 +1,66 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  // transition: background-color 0.3s, color 0.3s;
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+:root, body.light-theme {
+  --background-color: white;
+  --text-color: #333333;
+  --primary-bg-color: #f8f9fa;
+  --primary-text-color: #212529;
+  --border-color: #e9ecef;
+  --card-bg-color: #ffffff;
+  --button-bg-color-primary: #007bff;
+  --button-text-color: white;
+  --success-color: #28a745;
+  --warning-color: #dc3545;
+}
+
+body.dark-theme {
+  --background-color: #1a1a1a;
+  --text-color: #f0f0f0;
+  --primary-bg-color: #2c2c2c;
+  --primary-text-color: #eeeeee;
+  --border-color: #444444;
+  --card-bg-color: #333333;
+  --button-bg-color-primary: #555555;
+  --button-text-color: #eeeeee;
+  --success-color: #20b03d;
+  --warning-color: #ff6b78;
+}
+
+
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+.container {
+  padding: 20px;
+}
+
+.navbar {
+  background-color: var(--primary-bg-color) !important;
+  color: var(--primary-text-color) !important;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.item-card {
+  background-color: var(--card-bg-color);
+  border: 1px solid var(--border-color) !important;
+}
+.item-card button {
+  background-color: var(--button-bg-color-primary) !important;
+  color: var(--button-text-color) !important;
+}
+
+.wallet-info {
+  background-color: var(--primary-bg-color) !important;
+  border: 1px solid var(--border-color) !important;
+}
+.cart-table th, .cart-table td {
+    border: 1px solid var(--border-color) !important;
+}

@@ -1,0 +1,54 @@
+.item-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.item-card {
+    border: 1px solid var(--border-color);
+    background-color: var(--card-bg-color);
+    padding: 15px;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border-radius: 8px;
+}
+
+.price {
+    font-weight: bold;
+    color: green;
+    font-size: 1.2em;
+    margin: 10px 0;
+}
+
+.added-confirmation {
+  background-color: var(--success-color); /* Use theme success color */
+  color: white;
+  padding: 10px 15px;
+  border-radius: 4px;
+  font-weight: bold;
+  margin-top: auto;
+  min-height: 40px; /* Ensure height matches button for minimal layout shift */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.item-card button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 4px;
+    margin-top: auto;
+    transition: background-color 0.3s;
+    min-height: 40px;
+    /* Push button to the bottom */
+}
+
+.item-card button:hover {
+    background-color: #0056b3;
+}

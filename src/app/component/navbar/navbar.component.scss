@@ -1,0 +1,43 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: var(--primary-bg-color);
+  color: var(--primary-text-color);
+  border-bottom: 1px solid var(--border-color);
+}
+.navbar h1 {
+  margin: 0;
+  font-size: 1.5em;
+}
+.nav-links {
+  display: flex;
+  align-items: center;
+  margin-left: 30px; 
+}
+.nav-links a {
+  margin-left: 20px; 
+  color: var(--primary-text-color);
+  text-decoration: none;
+  padding: 5px 10px;
+  border-radius: 4px;
+  transition: background-color 0.3s;
+  font-weight: 500;
+  font-size: 1.1em;
+}
+.nav-links a:hover, .nav-links a.active {
+  background-color: var(--border-color);
+}
+.theme-toggle {
+  background-color: var(--card-bg-color); 
+  color: var(--primary-text-color);
+  border: 1px solid var(--border-color);
+  padding: 8px 15px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+.theme-toggle:hover {
+    filter: brightness(0.9);
+}

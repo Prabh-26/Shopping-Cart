@@ -1,0 +1,77 @@
+.wallet-info {
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  background-color: var(--primary-bg-color);
+  border: 1px solid var(--border-color);
+}
+.cart-section h3 {
+  margin-top: 20px;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 10px;
+}
+.empty-cart {
+  padding: 20px;
+  background-color: var(--card-bg-color);
+  border: 1px solid var(--border-color);
+  border-radius: 4px;
+}
+.cart-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-bottom: 20px;
+}
+.cart-table th, .cart-table td {
+  border: 1px solid var(--border-color);
+  padding: 12px;
+  text-align: left;
+}
+.cart-table th {
+  background-color: var(--primary-bg-color);
+  color: var(--primary-text-color); 
+  font-weight: bold;
+}
+.total-label {
+  text-align: right;
+  font-weight: bold;
+  font-size: 1.1em;
+}
+.total-amount {
+  font-weight: bold;
+  color: var(--success-color);
+  font-size: 1.1em;
+}
+.remove-btn {
+  background-color: var(--warning-color);
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: opacity 0.3s;
+}
+.remove-btn:hover {
+  opacity: 0.8;
+}
+.checkout-btn {
+  padding: 15px 25px;
+  font-size: 1.2em;
+  background-color: var(--success-color);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+.checkout-btn:hover:not(:disabled) {
+  filter: brightness(1.1);
+}
+.checkout-btn:disabled {
+  background-color: #6c757d;
+  cursor: not-allowed;
+}
+.warning {
+  color: var(--warning-color);
+  font-weight: bold;
+  margin-top: 10px;
+}

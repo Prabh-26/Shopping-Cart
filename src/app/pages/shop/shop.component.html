@@ -1,0 +1,24 @@
+<h2>🛍️ Shop Items</h2>
+
+<div *ngIf="loading$()" class="loading">Loading items...</div> 
+
+<div *ngIf="error$()" class="error">
+  Error loading shop items. Check console for details.
+</div>
+
+<div *ngIf="shopItems$().length > 0" class="item-list"> 
+  <div class="item-card" *ngFor="let item of shopItems$()">
+    <h3>{{ item.name }}</h3>
+    <p class="price">\${{ item.price }}</p>
+    
+    <button 
+        *ngIf="!isItemConfirmed(item.id)" 
+        (click)="addToCart(item)">
+      Add to Cart
+    </button>
+    
+    <div *ngIf="isItemConfirmed(item.id)" class="added-confirmation">
+      ✅ Added to Cart!
+    </div>
+  </div>
+</div>

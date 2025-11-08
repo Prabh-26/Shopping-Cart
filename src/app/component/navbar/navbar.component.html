@@ -1,0 +1,10 @@
+<nav class="navbar">
+  <h1>🛒 Angular Shop</h1>
+  <div class="nav-links">
+    <a routerLink="/shop" routerLinkActive="active">Shop</a>
+    <a routerLink="/profile" routerLinkActive="active">Profile (Cart)</a>
+  </div>
+  <button class="theme-toggle" (click)="themeService.toggleTheme()">
+    {{ themeService.toggleLabel$() }}
+  </button>
+</nav>
